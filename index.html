@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBasket Global | Everything You Need, Delivered Fresh</title>
+
+    <meta name="description" content="Shop fresh fruits, vegetables, groceries, dairy, bakery products and everyday essentials at FreshBasket Global.">
+
+    <meta name="keywords" content="online supermarket, grocery shopping, fresh vegetables, fruits, groceries, international supermarket">
+
+    <meta name="author" content="FreshBasket Global">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="FreshBasket Global">
+    <meta property="og:description" content="Everything You Need, Delivered Fresh.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="assets/images/favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/international.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+
+    <div class="announcement-bar">
+        <p>Fresh groceries delivered to your doorstep. Shop with FreshBasket Global!</p>
+    </div>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                FreshBasket<span>Global</span>
+            </a>
+
+            <div class="location-selector">
+                <span>Deliver to</span>
+                <strong id="selected-country">India</strong>
+            </div>
+
+            <form class="search-box" id="main-search">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search fruits, vegetables, groceries..."
+                    aria-label="Search products"
+                >
+
+                <button type="submit" aria-label="Search">
+                    🔍
+                </button>
+            </form>
+
+            <div class="header-actions">
+
+                <a href="login.html" class="header-link">
+                    <span>Account</span>
+                </a>
+
+                <a href="wishlist.html" class="header-link">
+                    <span>Wishlist</span>
+                </a>
+
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart
+                    (<span id="cart-count">0</span>)
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+
+        <nav class="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Shop All</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="shop.html?category=vegetables">Vegetables</a>
+
+            <a href="shop.html?category=fruits">Fruits</a>
+
+            <a href="shop.html?category=grocery">Groceries</a>
+
+            <a href="shop.html?category=dairy">Dairy</a>
+
+            <a href="shop.html?category=bakery">Bakery</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">WELCOME TO FRESHBASKET GLOBAL</span>
+
+                <h1>
+                    Everything You Need,
+                    <span>Delivered Fresh.</span>
+                </h1>
+
+                <p>
+                    Discover fresh fruits, vegetables, groceries and
+                    everyday essentials at affordable prices.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="shop.html" class="btn btn-primary">
+                        Shop Now
+                    </a>
+
+                    <a href="categories.html" class="btn btn-secondary">
+                        Explore Categories
+                    </a>
+
+                </div>
+
+                <div class="hero-benefits">
+
+                    <span>✓ Fresh Products</span>
+
+                    <span>✓ Great Prices</span>
+
+                    <span>✓ Convenient Shopping</span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900"
+                    alt="Fresh fruits and vegetables"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- Service Benefits -->
+
+        <section class="benefits">
+
+            <div class="benefit-card">
+                <span>🥬</span>
+                <h3>Fresh Quality</h3>
+                <p>Carefully selected grocery products.</p>
+            </div>
+
+            <div class="benefit-card">
+                <span>🚚</span>
+                <h3>Convenient Delivery</h3>
+                <p>Choose convenient delivery options.</p>
+            </div>
+
+            <div class="benefit-card">
+                <span>💳</span>
+                <h3>Flexible Payments</h3>
+                <p>Multiple payment options when available.</p>
+            </div>
+
+            <div class="benefit-card">
+                <span>🎧</span>
+                <h3>Customer Support</h3>
+                <p>We're here to help with your orders.</p>
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">EXPLORE OUR STORE</span>
+                    <h2>Shop by Category</h2>
+                </div>
+
+                <a href="categories.html" class="view-all">
+                    View All →
+                </a>
+
+            </div>
+
+            <div class="category-grid" id="category-container">
+
+                <!-- Categories generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- Promotional Banner -->
+
+        <section class="promo-banner">
+
+            <div class="promo-content">
+
+                <span>FRESH PICKS FOR EVERY HOME</span>
+
+                <h2>
+                    Make Every Meal
+                    <br>
+                    More Delicious.
+                </h2>
+
+                <p>
+                    Explore our grocery collection and discover
+                    something fresh for your kitchen.
+                </p>
+
+                <a href="shop.html" class="btn btn-primary">
+                    Explore Products
+                </a>
+
+            </div>
+
+            <div class="promo-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700"
+                    alt="Fresh salad ingredients"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- Featured Products -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">OUR SELECTION</span>
+                    <h2>Featured Products</h2>
+                </div>
+
+                <a href="shop.html" class="view-all">
+                    Shop All →
+                </a>
+
+            </div>
+
+            <div class="product-grid" id="featured-products">
+
+                <!-- Products generated by JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- Newsletter -->
+
+        <section class="newsletter">
+
+            <div>
+
+                <h2>Stay Fresh with FreshBasket</h2>
+
+                <p>
+                    Subscribe to receive store updates and special offers.
+                </p>
+
+            </div>
+
+            <form id="newsletter-form">
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+            <p id="newsletter-message" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+
+                <a href="index.html" class="logo">
+                    FreshBasket<span>Global</span>
+                </a>
+
+                <p>
+                    Everything You Need, Delivered Fresh.
+                    Your convenient destination for groceries
+                    and everyday essentials.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="shop.html">Shop</a>
+
+                <a href="categories.html">Categories</a>
+
+                <a href="about.html">About Us</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Customer Service</h3>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="faq.html">FAQs</a>
+
+                <a href="orders.html">My Orders</a>
+
+                <a href="tracking.html">Track Order</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Legal</h3>
+
+                <a href="privacy-policy.html">Privacy Policy</a>
+
+                <a href="terms.html">Terms & Conditions</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="current-year"></span>
+                FreshBasket Global. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/international.js"></script>
+
+</body>
+</html>
